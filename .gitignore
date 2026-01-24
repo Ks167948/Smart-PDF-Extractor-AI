@@ -1,0 +1,12 @@
+node_modules/
+
+# client
+client/dist/
+client/.env
+client/.env.*
+
+# server
+server/uploads/
+server/.env
+server/.env.*
+
